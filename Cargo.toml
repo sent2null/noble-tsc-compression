@@ -1,0 +1,12 @@
+[package]
+name = "tsc_hutter"
+version = "2.0.0"
+edition = "2021"
+description = "Topological Salience Compression (.tsc v2) CLI for Hutter Prize enwik8"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
